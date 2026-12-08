@@ -1,48 +1,72 @@
 {
-  "lockVersion": 2,
+  "lockVersion": 3,
   "packages": [
     {
       "name": "echolang/libjson",
       "version": "0.3.0",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echolang/libjson"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
       "rev": "5d646d796c5ba5c60670231d80ec0f151a7598c6",
       "sha256": "91bdc6d0a553efc11e46ff1dee29916367679ebb5f3d425b7e317ccf7407ff31",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/libjson/0.3.0",
+        "sha256": "5b09e6f567c0060cad9bc105dc5f3504f46da6245d0275b6bfefa946f80240df",
+        "path": ""
+      },
       "requires": []
     },
     {
       "name": "echolang/libcommand",
       "version": "0.1.6",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echolang/libcommand"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
       "rev": "4020d4f35546c78372c06aa01248776bed596758",
       "sha256": "4bfae8b9b27946520a9baa3cfa4cb4afa1d3cc91067e9593165442b54eb3bee5",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/libcommand/0.1.6",
+        "sha256": "b675fff218191039c1e4313e83d3cdca65211ddc07f742139f40702520c5fc0a",
+        "path": ""
+      },
       "requires": []
     },
     {
       "name": "echolang/libhttp",
       "version": "0.2.11",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echolang/libhttp"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
       "rev": "382feefc608d44a51b6fbee5c9560f86b64c9385",
       "sha256": "55ae981ca262ea2cf8eeebe437907af386e35bdaba82e15c4f6518f7556fb932",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/libhttp/0.2.11",
+        "sha256": "b4994d7369908f946ae7daf6a013abef197a1b25b314ffeed2f4f2fe7bf16e4c",
+        "path": ""
+      },
       "requires": []
     },
     {
       "name": "echolang/libcurl",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echolang/libcurl"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
-      "rev": "169745d9e37218aecefa04b413ed7a48884663af",
-      "sha256": "d1073a31a444a3a644e18a9eb69c469d0c3f7d06517d83c1951ddac929ebdd47",
+      "rev": "29eb5a3766dc458a79caafaf046d08e0cbda7a5f",
+      "sha256": "2d058ba7671879bcbec34cd219011cbfc7ee08f2a041fd889a4fd05914be8ad1",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/libcurl/1.0.2",
+        "sha256": "80ae6ff7df5cc98b9b448cedfbb3e8c4929ca098e6591c2792df3e7e60979275",
+        "path": ""
+      },
       "requires": []
     }
   ]

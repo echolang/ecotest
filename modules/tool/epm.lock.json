@@ -1,26 +1,38 @@
 {
-  "lockVersion": 2,
+  "lockVersion": 3,
   "packages": [
     {
       "name": "echolang/libjson",
       "version": "0.3.0",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echolang/libjson"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
       "rev": "5d646d796c5ba5c60670231d80ec0f151a7598c6",
       "sha256": "91bdc6d0a553efc11e46ff1dee29916367679ebb5f3d425b7e317ccf7407ff31",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/libjson/0.3.0",
+        "sha256": "5b09e6f567c0060cad9bc105dc5f3504f46da6245d0275b6bfefa946f80240df",
+        "path": ""
+      },
       "requires": []
     },
     {
       "name": "echolang/libcommand",
       "version": "0.1.6",
       "source": {
-        "kind": "git",
-        "url": "https://github.com/echolang/libcommand"
+        "kind": "repository",
+        "name": "pack",
+        "url": "https://pack.echoc.dev"
       },
       "rev": "4020d4f35546c78372c06aa01248776bed596758",
       "sha256": "4bfae8b9b27946520a9baa3cfa4cb4afa1d3cc91067e9593165442b54eb3bee5",
+      "dist": {
+        "url": "https://pack.echoc.dev/dl/echolang/libcommand/0.1.6",
+        "sha256": "b675fff218191039c1e4313e83d3cdca65211ddc07f742139f40702520c5fc0a",
+        "path": ""
+      },
       "requires": []
     }
   ]

@@ -11,12 +11,12 @@
 #[epm::description: "HTTP integration testing on top of ecotest"]
 
 #[depends: "../.."]
-#[requires: "echolang/libcurl" { version: "^1.0", source: git "https://github.com/echolang/libcurl" }]
-#[requires: "echolang/libjson" { version: "^0.3", source: git "https://github.com/echolang/libjson" }]
+#[requires: "echolang/libcurl" { version: "^1.0" }]
+#[requires: "echolang/libjson" { version: "^0.3" }]
 
 #[sources: "src/*.eco"]
 
 #[target: test] {
     #[sources: "tests/*.eco"]
-    #[requires: "echolang/libhttp" { version: "^0.2", source: git "https://github.com/echolang/libhttp" }]
+    #[requires: "echolang/libhttp" { version: "^0.2" }]
 }

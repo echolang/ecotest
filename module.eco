@@ -21,8 +21,8 @@
 #[target: exe { name: "ecotest", entry: "cli/main.eco", public: true }] {
     #[sources: "cli/*.eco"]
     #[sources: "modules/tool/src/**/*.eco"]
-    #[requires: "echolang/libcommand" { version: "^0.1", source: git "https://github.com/echolang/libcommand" }]
-    #[requires: "echolang/libjson" { version: "^0.3", source: git "https://github.com/echolang/libjson" }]
+    #[requires: "echolang/libcommand" { version: "^0.1" }]
+    #[requires: "echolang/libjson" { version: "^0.3" }]
 }
 
 #[target: test] {
