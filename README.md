@@ -18,7 +18,7 @@ Checks and test events for `echoc test`. Failures name the test's line, and the 
 From your project directory:
 
 ```bash
-epm add echolang/ecotest --git https://github.com/echolang/ecotest --range ^0.3
+epm add echolang/ecotest
 ```
 
 The require belongs on the test target. The library is standard library only, so any module can add it there. The CLI, JSON and HTTP libraries compile into the `ecotest` binary. Your tests stay on the standard library.
@@ -26,7 +26,7 @@ The require belongs on the test target. The library is standard library only, so
 ```echo
 #[target: test] {
     #[sources: "tests/**/*.eco"]
-    #[requires: "echolang/ecotest" { version: "^0.3", source: git "https://github.com/echolang/ecotest" }]
+    #[requires: "echolang/ecotest" { version: "^0.3" }]
 }
 ```
 
@@ -308,7 +308,7 @@ The tool starts each service, waits until it is ready, exports `ECOTEST_<NAME>_U
 `modules/http` is a second package in this git repo. Same tests talk to a deployed URL, a service the tool started, or an app dispatched in process.
 
 ```echo
-#[requires: "echolang/ecotest/modules/http" { version: "^0.3", source: git "https://github.com/echolang/ecotest" }]
+#[requires: "echolang/ecotest/modules/http" { version: "^0.3" }]
 ```
 
 One `Api`, plus `live` for a service the tool started:
